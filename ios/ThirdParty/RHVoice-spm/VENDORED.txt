@@ -1,0 +1,18 @@
+RHVoice for iOS, vendored by tool/vendor_rhvoice.sh -- rerun it to update.
+
+RHVoice-spm 1.18.3 (https://github.com/IhorShevchuk/RHVoice-spm)
+  commit 5af02e4af71662e50f68324c021e88285266efe7
+  Package.swift, Sources/, LICENSE, README.md: unchanged.
+RHVoice (fc0040f)
+  commit fc0040f80740bb1ebbc0b7bf32e530b6afaedbec (https://github.com/RHVoice/RHVoice)
+  LICENSE.md, README.md, licenses/, src/{core,hts_engine,lib,audio,include},
+  src/third-party/{utf8,rapidxml}, src/wininst/SConscript, src/pkg/SConscript:
+  unchanged.
+  external/libs/boost: the 435 Boost headers the build includes, and
+  all of Boost.Config and Boost.Predef, unchanged, at the commits RHVoice pins.
+  Boost is under the Boost Software License 1.0 (LICENSE_1_0.txt).
+
+Left out: RHVoice's other submodules (voices, languages, CLDR), which the
+build does not use. Licences: RHVoice-spm GPL-2.0 (LICENSE); RHVoice GPL-2.0
+(LICENSE.md), its core LGPL-2.1-or-later and hts_engine GPL-2.0-or-later as
+their file headers say.

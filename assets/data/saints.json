@@ -1,0 +1,10 @@
+{
+ "note": "Placeholder saints for the public source tree; the real dataset is not published. See docs/OPEN_SOURCE.md.",
+ "saints": [
+  {"id": "0101-placeholder-saint-one", "month": 1, "day": 1, "name": "Placeholder saint one", "aliases": [], "on_mpc": true, "in_catalog": true, "life": "Placeholder life. The real lives are not part of the public source.", "life_source": "local", "troparion": "Placeholder troparion."},
+  {"id": "0102-placeholder-saint-two", "month": 1, "day": 2, "name": "Placeholder saint two", "aliases": [], "on_mpc": true, "in_catalog": true, "life": "Placeholder life.", "life_source": "local"}
+ ],
+ "feasts": [],
+ "days": {"0101": ["0101-placeholder-saint-one"], "0102": ["0102-placeholder-saint-two"]},
+ "lectionary": {}
+}

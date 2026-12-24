@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The artwork's own ground, so the icon bleeds to the mask edge instead
+         of sitting on the launcher's white plate. -->
+    <color name="ic_launcher_background">#33010C</color>
+</resources>

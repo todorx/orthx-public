@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The release build's resource shrinker drops resources the code does not
+     reference by R id. The notification icon is named only as a string in
+     notification_service.dart, so it has to be kept by hand. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_notification" />

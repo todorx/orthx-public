@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status-bar icon for the daily notification: the Orthodox cross from the
+     launcher icon. Android draws small icons as a white silhouette, so the
+     full-colour launcher icon would show up as a blank square. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11,2h2v20h-2z M9,4h6v1.6h-6z M6,8h12v2h-12z M8,14.6L16,17.6L16,19.6L8,16.6z" />
+</vector>

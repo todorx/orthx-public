@@ -1,0 +1,65 @@
+name: pravoslaven
+description: Кандило (Православен календар) — the Macedonian Orthodox Church calendar, prayers and lives of the saints.
+publish_to: 'none'
+version: 1.4.1+17
+
+environment:
+  sdk: '>=3.7.0 <4.0.0'
+
+# Caret constraints at the versions in pubspec.lock.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.9
+  intl: ^0.20.3
+  path: ^1.9.1
+  sqflite: ^2.4.4
+  shared_preferences: ^2.5.5
+  flutter_local_notifications: ^22.3.1
+  flutter_timezone: ^5.1.0
+  timezone: ^0.11.1
+  url_launcher: ^6.3.3
+  flutter_map: ^8.3.2
+  latlong2: ^0.10.1
+  flutter_map_vector_tiles: ^2.11.0
+  flutter_markdown_plus: ^1.0.12
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/db/
+    - assets/icons/saints/
+    - assets/images/
+    # The privacy policy and terms are shown in the app from these same files.
+    - docs/PRIVACY_POLICY.md
+    - docs/TERMS_OF_SERVICE.md
+    - docs/ICON_CREDITS.md
+    # Licences of the iOS read-aloud voice, for the licence page.
+    - assets/licenses/
+  fonts:
+    # Variable fonts: one file carries every weight (Manrope 200-800, Lora
+    # 400-700). Text styles set both fontWeight and the wght variation; see
+    # appTextStyle in lib/theme/app_theme.dart. Licences: OFL-*.txt beside them.
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope-Variable.ttf
+    - family: Lora
+      fonts:
+        - asset: assets/fonts/Lora-Variable.ttf
+        - asset: assets/fonts/Lora-Italic-Variable.ttf
+          style: italic
+    # Dyslexia-friendly face, switched on in the accessibility sheet. Static
+    # Regular and Bold. Licence: assets/fonts/OFL-OpenDyslexic.txt.
+    - family: OpenDyslexic
+      fonts:
+        - asset: assets/fonts/OpenDyslexic-Regular.otf
+        - asset: assets/fonts/OpenDyslexic-Bold.otf
+          weight: 700

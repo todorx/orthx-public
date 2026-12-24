@@ -1,0 +1,42 @@
+Voice data read by the RHVoice engine, bundled by tool/vendor_rhvoice.sh.
+Every file is copied from upstream unchanged.
+
+languages/Macedonian
+  https://github.com/RHVoice/Macedonian, commit e9473cbddaadb82e84780a18fd1d5ae70fee954b
+  (the commit RHVoice fc0040f80740bb1ebbc0b7bf32e530b6afaedbec pins). Licence: COPYING (AGPL-3.0).
+
+voices/suze
+  https://github.com/RHVoice/suze-mkd, commit 8190045a74ebde4674e37ea3b01846908f1b5a4d.
+  README.md, voice.info, voice.params and the 24000 folder; the other
+  sample rate is not shipped.
+  Suze - Macedonian female voice for RHVoice. Copyright UNICEF. Licensed under
+  Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+  (https://creativecommons.org/licenses/by-nc-nd/4.0/). See README.md.
+
+SHA-256:
+0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0  languages/Macedonian/COPYING
+629ce3398cfad1aa3d44c305dd396cf839aa189b66dea1d719d5b36abe21a792  languages/Macedonian/downcase.fst
+98568d3b3542a0044bb0c3a66263a27207754fbdddc1675f9baab21e9e9ae1c7  languages/Macedonian/dur-mod.dt
+7340370779916b81e19cbc0d6f8f9075d08e63f76a8a07db00b39b35ee854d00  languages/Macedonian/emoji.fst
+ced6dd2739554bd6310e7dd706b6f5881fe842b7935c8168a5aeced3e3c4b255  languages/Macedonian/g2p.fst
+5d2d9d2e2a64f90006f22029f7552ff28cbb7a5f06077b4410a1347e70569637  languages/Macedonian/gpos.fst
+11f18cf11d3ba3ba2884d3df483d91a6d30f03d96512a940fa543edd9315a852  languages/Macedonian/key.fst
+90e93aba2ae671ba99247069d77d6acdaf6db4d17162a683030296420d6bd763  languages/Macedonian/labelling.xml
+d48c372f7cb8e7c1dea3792383af3d3679b8e7c1dc374bc4718fca68bb13fdaa  languages/Macedonian/language.conf
+cd4666292178b89b058d2354de172c29354ba8132a4120f4fc8872e21c09b024  languages/Macedonian/language.info
+f24c6cf143b3f3a5211c42a8a25657dbf1d75f090fa0719c3f0d23f75cb8dfc8  languages/Macedonian/lseq.fst
+7dfba42ee6fa5fe48d2731d387d4517ca335598f7b2d4b8e36abc1bc0534cf0b  languages/Macedonian/msg.fst
+39774a49e5d40d99d4e95d60ff2a33113a64e37a1afaf02c3bdc1bafa08719b9  languages/Macedonian/numbers.fst
+be4d92673cb8a8868c8abfeecb70233fe99e26bc935b84f12e9fdd69bba5b9de  languages/Macedonian/pg2p.fst
+6a9264c6d234a9a120a60f94975481c1cade68d3b7b98978d67920216d5d5a2f  languages/Macedonian/phonemes.xml
+4ed79f2178d31fe520c87f8bc8f5a1a9cb41dd7e0bdd537ec5341006178fe4c2  languages/Macedonian/phrasing.dt
+01a665b31ce161a62a874eea1e78f80b5fd70aee9a137d8545c3885e64ed6834  languages/Macedonian/pitch-mod.dt
+08bbf1b6d78c0f989a2578d779df10a6cb19956c65f600540f12edd074599948  languages/Macedonian/spell.fst
+fdf77392600f84700651bb28d163e145487ae1709b2ea22b19721e89122e2159  languages/Macedonian/syl.fst
+1001dfcbad28d67895415e5430264c590d699d450979acf48c6cb8fbede02cd8  languages/Macedonian/tok.fst
+5cc21d86921ce0116bc935e05e4cda99c58d2f9c9ee25d4b73f5f8e23a4d857e  languages/Macedonian/userdict/src/dictionary.txt
+1a5c6cc05b917ca9ec4b71dfca88eb9dcde1641c1de83192145803766d2662a7  voices/suze/24000/bpf.txt
+a776d386cdf90cb96309f4e66fbdc5a754ec5d1adb4a9441c459c97f2a260d40  voices/suze/24000/voice.data
+a88d702a54f873d77993c2f0e836c81f4cfa7dcaa4052969b6a907a516f94d19  voices/suze/README.md
+ea87b1d0fcaeb2ce481c035aff16913a48a1188efd63a92e39dea321ccad01b4  voices/suze/voice.info
+ed504c9758f079b336c58a50dafac524d5020d258bae51d35da920cb54c86867  voices/suze/voice.params

@@ -33,7 +33,7 @@ builds and runs on the simulator, has a signing team with automatic signing,
 and its launch screen is the logo on the logo's red. Archiving and uploading
 still happen by hand in Xcode.
 The logo, a кандило with the Вељуса cross on its cup, is
-`assets/app-icons/logo.png` (a 2000 px export of the owner's Affinity file);
+`assets/app-icons/logo.png` (a 1024 px export of `tool/icons/app_icon.svg`);
 `tool/generate_app_icons.sh` renders from it the iOS icons, the launch image
 and the Android icons (macOS, with sips). Android follows
 the iOS release, and its `applicationId` is deliberately
@@ -89,9 +89,10 @@ produce an artifact that way, because Play would reject it.
 | `tool/data/sources/` | What `tool/build_saints.py` builds it from, kept out of the app: `mpc_commemorations.json`, `mpc_lives.json`, `orthocal_saints_mk.json`, `mk_local_saints.json` |
 | `docs/` | Privacy policy and terms of service (also bundled as in-app assets), icon credits, review tracking |
 | `tool/` | Release and maintenance scripts |
+| `tool/icons/` | The app's own icons as SVG; `tool/build_icon_font.py` turns them into `assets/fonts/KandiloIcons.ttf` (names in `lib/theme/app_icons.dart`) |
 | `ios/` | iOS platform folder — signing team set, automatic signing; ships first |
 | `lib/theme/` | The Киновар design: tokens, colours, cards; Manrope (UI) and Lora (headings, scripture) |
-| `assets/app-icons/` | The logo, `logo.png` (2000px): every launcher icon and the launch image are rendered from it by `tool/generate_app_icons.sh` |
+| `assets/app-icons/` | The logo, `logo.png` (1024px): every launcher icon and the launch image are rendered from it by `tool/generate_app_icons.sh` |
 
 ## Saints' lives review
 

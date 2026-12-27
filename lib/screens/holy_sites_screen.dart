@@ -12,8 +12,10 @@ import 'package:url_launcher/url_launcher.dart';
 import '../data/holy_sites_data.dart';
 import '../data/holy_sites_more.dart';
 import '../data/macedonia_outline.dart';
+import '../theme/app_icons.dart';
 import '../theme/app_theme.dart';
 import '../theme/app_widgets.dart';
+import '../theme/rubric.dart';
 import 'calendar/row_card.dart';
 import 'saints_screen.dart' show latinToCyrillic;
 
@@ -1004,9 +1006,16 @@ class _SiteCard extends StatelessWidget {
             ),
           ),
           const SizedBox(height: AppSpace.xs),
-          Text(
-            _kindAndPlace(site),
-            style: uiTextStyle(AppType.small, color: c.muted, height: 1.4),
+          IconLabel(
+            icon: switch (site.kind) {
+              HolySiteKind.monastery => AppIcons.monastery,
+              HolySiteKind.church => AppIcons.church,
+            },
+            color: c.muted,
+            child: Text(
+              _kindAndPlace(site),
+              style: uiTextStyle(AppType.small, color: c.muted, height: 1.4),
+            ),
           ),
           const SizedBox(height: AppSpace.l),
           PillButton(

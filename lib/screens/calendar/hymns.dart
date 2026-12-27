@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../data/saint_icons.dart';
 import '../../services/read_aloud.dart';
+import '../../theme/app_icons.dart';
 import '../../theme/app_theme.dart';
 import '../../theme/app_widgets.dart';
 import '../../theme/drop_cap.dart';
@@ -107,10 +108,10 @@ class _HymnPageState extends State<HymnPage> {
     final entry = widget.entry;
     final c = context.colors;
     // Each hymn on the page itself, under its red rubric.
-    Widget hymn(String label, String text) => Column(
+    Widget hymn(String label, IconData icon, String text) => Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Rubric(label),
+        Rubric(label, icon: icon),
         const SizedBox(height: AppSpace.m),
         DropCapText(
           text,
@@ -146,10 +147,10 @@ class _HymnPageState extends State<HymnPage> {
           ),
           overlay: ReadAloudBar(owner: _readingOwner, bottomSafeArea: true),
           children: [
-            hymn('Тропар', entry.troparion),
+            hymn('Тропар', AppIcons.troparion, entry.troparion),
             if (entry.kontakion case final kontakion?) ...[
               const SizedBox(height: AppSpace.xxl),
-              hymn('Кондак', kontakion),
+              hymn('Кондак', AppIcons.kontakion, kontakion),
             ],
             const SizedBox(height: AppSpace.xxl),
             Text(

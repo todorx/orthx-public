@@ -48,6 +48,10 @@ flutter:
     # Variable fonts: one file carries every weight (Manrope 200-800, Lora
     # 400-700). Text styles set both fontWeight and the wght variation; see
     # appTextStyle in lib/theme/app_theme.dart. Licences: OFL-*.txt beside them.
+    # The app's own icons; see tool/build_icon_font.py.
+    - family: KandiloIcons
+      fonts:
+        - asset: assets/fonts/KandiloIcons.ttf
     - family: Manrope
       fonts:
         - asset: assets/fonts/Manrope-Variable.ttf

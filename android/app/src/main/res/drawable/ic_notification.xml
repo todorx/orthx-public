@@ -1,13 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Status-bar icon for the daily notification: the Orthodox cross from the
-     launcher icon. Android draws small icons as a white silhouette, so the
-     full-colour launcher icon would show up as a blank square. -->
+<!-- Status-bar icon for the daily notification: the кандило of the launcher
+     icon. Android draws small icons as a white silhouette, so the full-colour
+     launcher icon would show up as a blank square. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp"
     android:height="24dp"
     android:viewportWidth="24"
     android:viewportHeight="24">
     <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M10.5,3.7a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12 .8v1.4M11 4.900L5.200 13.400c-.4.800 0 1.400 1 1.400M13 4.900l5.800 8.500c.4.800 0 1.400-1 1.400M12 5.300v3.400" />
+    <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M11,2h2v20h-2z M9,4h6v1.6h-6z M6,8h12v2h-12z M8,14.6L16,17.6L16,19.6L8,16.6z" />
+        android:pathData="M8 12.2c.2-2.5 1.9-3.900 4-3.900s3.800 1.400 4 3.900z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M6.500 13.400h11v1.3h-.6c-.3 3-2.2 4.900-4.900 4.900s-4.600-1.900-4.900-4.900h-.6z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12 19.300l1.700 2.2-1.700 2.3-1.7-2.3z" />
 </vector>

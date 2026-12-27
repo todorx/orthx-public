@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../services/app_preferences.dart';
 import '../services/notification_service.dart';
+import '../theme/app_icons.dart';
 import '../theme/app_theme.dart';
 import '../theme/app_widgets.dart';
 
@@ -285,7 +286,7 @@ class _Preview extends StatelessWidget {
                       borderRadius: BorderRadius.circular(8),
                     ),
                     child: const Icon(
-                      Icons.local_fire_department_outlined,
+                      AppIcons.kandilo,
                       color: Colors.white,
                       size: 20,
                     ),

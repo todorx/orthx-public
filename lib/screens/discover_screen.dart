@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import '../app_features.dart';
 import '../app_version.dart';
 import '../services/app_preferences.dart';
+import '../theme/app_icons.dart';
 import '../theme/app_theme.dart';
 import '../theme/app_widgets.dart';
 import '../theme/cross_watermark.dart';
@@ -56,6 +57,7 @@ class DiscoverScreen extends StatelessWidget {
       subtitle: 'Житија, со пребарување',
       onTap: onOpenSaints,
       filled: true,
+      icon: AppIcons.saint,
     );
     return ListView(
       padding: EdgeInsets.fromLTRB(
@@ -146,6 +148,7 @@ class _BigCard extends StatelessWidget {
     required this.subtitle,
     required this.onTap,
     required this.filled,
+    this.icon,
   });
 
   /// The card's height: room for the church drawing above the title.
@@ -162,6 +165,9 @@ class _BigCard extends StatelessWidget {
   final String subtitle;
   final VoidCallback onTap;
   final bool filled;
+
+  /// Stands above the title.
+  final IconData? icon;
 
   @override
   Widget build(BuildContext context) {
@@ -265,6 +271,12 @@ class _BigCard extends StatelessWidget {
                                 ),
                               ),
                             ),
+                          ),
+                          const SizedBox(height: AppSpace.m),
+                        ],
+                        if (icon case final mark?) ...[
+                          ExcludeSemantics(
+                            child: Icon(mark, size: 32, color: fg),
                           ),
                           const SizedBox(height: AppSpace.m),
                         ],

@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import '../app_features.dart';
 import '../services/app_preferences.dart';
 import '../services/notification_service.dart';
+import '../theme/app_icons.dart';
 import '../theme/app_theme.dart';
 import '../theme/app_widgets.dart';
 import '../theme/entrances.dart';
@@ -328,24 +329,24 @@ class _ContentsStep extends StatelessWidget {
   Widget build(BuildContext context) {
     final rows = <(IconData, String, String)>[
       (
-        Icons.calendar_today_outlined,
+        AppIcons.calendar,
         'Денот во Црквата',
         'Празник, пост, читања и светители',
       ),
       kBibleTabVisible
           ? (
-            Icons.menu_book_outlined,
+            AppIcons.bible,
             'Свето Писмо и молитвеник',
             'Продолжете каде што застанавте',
           )
-          : (Icons.menu_book_outlined, 'Молитвеник', 'Молитви за секој ден'),
+          : (AppIcons.bible, 'Молитвеник', 'Молитви за секој ден'),
       kSaintsTabVisible
           ? (
-            Icons.place_outlined,
+            AppIcons.holyPlace,
             'Светители и светињи',
             'Житија и мапа на манастирите и црквите',
           )
-          : (Icons.place_outlined, 'Светињи', 'Мапа на манастирите и црквите'),
+          : (AppIcons.holyPlace, 'Светињи', 'Мапа на манастирите и црквите'),
     ];
     return Padding(
       padding: const EdgeInsets.only(bottom: 26),
@@ -582,7 +583,7 @@ class _BellState extends State<_Bell> with SingleTickerProviderStateMixin {
                 child:
                     reduced
                         ? const Icon(
-                          Icons.notifications_none_outlined,
+                          AppIcons.bell,
                           size: 40,
                           color: _cinnabar,
                         )
@@ -607,7 +608,7 @@ class _BellState extends State<_Bell> with SingleTickerProviderStateMixin {
                             );
                           },
                           child: const Icon(
-                            Icons.notifications_none_outlined,
+                            AppIcons.bell,
                             size: 40,
                             color: _cinnabar,
                           ),

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../data/saint_icons.dart';
 import '../../models/saint.dart';
+import '../../theme/app_icons.dart';
 import '../../theme/app_theme.dart';
 import '../../theme/app_widgets.dart';
 import '../../theme/drop_cap.dart';
@@ -76,7 +77,12 @@ class SaintDetails extends StatelessWidget {
     );
     // Without the head, the first section opens the content: no gap above.
     var opened = showHead;
-    Widget section(String label, Widget body, {bool rubric = false}) {
+    Widget section(
+      String label,
+      Widget body, {
+      bool rubric = false,
+      IconData? icon,
+    }) {
       final gap = opened ? AppSpace.xxl : 0.0;
       opened = true;
       return Padding(
@@ -84,7 +90,13 @@ class SaintDetails extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            rubric ? Rubric(label) : SectionLabel(label),
+            rubric
+                ? Rubric(label, icon: icon)
+                : IconLabel(
+                  icon: icon,
+                  color: c.muted,
+                  child: SectionLabel(label),
+                ),
             const SizedBox(height: AppSpace.m),
             body,
           ],
@@ -92,7 +104,7 @@ class SaintDetails extends StatelessWidget {
       );
     }
 
-    Widget hymn(String label, String text) {
+    Widget hymn(String label, IconData icon, String text) {
       final words = DropCapText(
         text,
         capColor: c.primaryText,
@@ -101,6 +113,7 @@ class SaintDetails extends StatelessWidget {
       return section(
         label,
         rubric: true,
+        icon: icon,
         cards
             ? AppCard(
               color: c.primaryTint,
@@ -163,8 +176,8 @@ class SaintDetails extends StatelessWidget {
             below,
           ],
         ],
-        if (reading.troparion != null) hymn('ТРОПАР', reading.troparion!),
-        if (reading.kontakion != null) hymn('КОНДАК', reading.kontakion!),
+        if (reading.troparion != null) hymn('ТРОПАР', AppIcons.troparion, reading.troparion!),
+        if (reading.kontakion != null) hymn('КОНДАК', AppIcons.kontakion, reading.kontakion!),
         section(
           reading.life == null || isShortLife(reading.life)
               ? 'СПОМЕН'
@@ -182,6 +195,10 @@ class SaintDetails extends StatelessWidget {
                 'спомен во својот календар.',
                 style: prose(17.5),
               ),
+          icon:
+              reading.life == null || isShortLife(reading.life)
+                  ? null
+                  : AppIcons.life,
         ),
         if (lesson != null && lesson.isNotEmpty)
           section('ДУХОВНА ПОУКА', Text(lesson, style: prose(17.5))),

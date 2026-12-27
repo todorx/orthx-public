@@ -4,6 +4,7 @@ import '../../data/bible_book_reference.dart';
 import '../../models/bible.dart';
 import '../../models/orthocal.dart';
 import '../../services/screen_protection.dart';
+import '../../theme/app_icons.dart';
 import '../../theme/app_theme.dart';
 import '../../theme/app_widgets.dart';
 import '../../viewmodels/pravoslaven_viewmodel.dart';
@@ -220,7 +221,7 @@ class _ReadingsList extends StatelessWidget {
 
     if (readings.isEmpty) {
       return const InfoCard(
-        icon: Icons.menu_book_outlined,
+        icon: AppIcons.bible,
         text: noApostleAndGospelText,
       );
     }
@@ -230,7 +231,7 @@ class _ReadingsList extends StatelessWidget {
       children: [
         if (noLiturgyReadings) ...[
           const InfoCard(
-            icon: Icons.menu_book_outlined,
+            icon: AppIcons.bible,
             text: noApostleAndGospelText,
           ),
           const SizedBox(height: AppSpace.s),
@@ -422,7 +423,7 @@ class _ReadingSheetState extends State<_ReadingSheet> {
         if (canOpenInBible) ...[
           PillButton(
             label: 'Отвори во Библија',
-            icon: Icons.menu_book,
+            icon: AppIcons.bible,
             onPressed: () {
               Navigator.of(context).pop();
               widget.onNavigateToBible?.call(

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
+import 'package:pravoslaven/theme/app_icons.dart';
 import 'package:pravoslaven/models/calendar.dart';
 import 'package:pravoslaven/models/orthocal.dart';
 import 'package:pravoslaven/screens/calendar/day_card.dart';
@@ -177,14 +178,14 @@ void main() {
         return icons.single;
       }
 
-      expect(await iconFor(FastType.noFast), Icons.restaurant_outlined);
-      expect(await iconFor(FastType.fishFast), Icons.set_meal_outlined);
-      expect(await iconFor(FastType.oilFast), isNot(Icons.set_meal_outlined));
+      expect(await iconFor(FastType.noFast), AppIcons.fastNone);
+      expect(await iconFor(FastType.fishFast), AppIcons.fastFish);
+      expect(await iconFor(FastType.oilFast), isNot(AppIcons.fastFish));
       expect(
         await iconFor(FastType.strictFast),
-        isNot(Icons.set_meal_outlined),
+        isNot(AppIcons.fastFish),
       );
-      expect(await iconFor(FastType.dairyFast), isNot(Icons.set_meal_outlined));
+      expect(await iconFor(FastType.dairyFast), isNot(AppIcons.fastFish));
     },
   );
 }

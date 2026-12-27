@@ -6,6 +6,7 @@ import '../services/notification_service.dart';
 import '../services/read_aloud.dart';
 import '../services/screen_protection.dart';
 import '../shell_scope.dart';
+import '../theme/app_icons.dart';
 import '../theme/app_tab_bar.dart';
 import '../theme/app_theme.dart';
 import '../theme/readable_width.dart';
@@ -117,11 +118,11 @@ class _HomeShellState extends State<HomeShell>
   DailyNotificationSettings _notifSettings = const DailyNotificationSettings();
 
   static final List<AppTab> _allTabs = [
-    const AppTab(label: 'Денес', icon: Icons.home_outlined),
-    const AppTab(label: 'Календар', icon: Icons.calendar_month_outlined),
-    const AppTab(label: 'Библија', icon: Icons.menu_book_outlined),
-    const AppTab(label: 'Молитви', icon: Icons.favorite_border),
-    const AppTab(label: 'Откриј', icon: Icons.star_border),
+    const AppTab(label: 'Денес', icon: AppIcons.today),
+    const AppTab(label: 'Календар', icon: AppIcons.calendar),
+    const AppTab(label: 'Библија', icon: AppIcons.bible),
+    const AppTab(label: 'Молитви', icon: AppIcons.prayers),
+    const AppTab(label: 'Откриј', icon: AppIcons.discover),
   ];
 
   @override

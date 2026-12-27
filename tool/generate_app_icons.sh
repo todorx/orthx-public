@@ -1,7 +1,8 @@
 #!/bin/bash
 # Renders every launcher icon and the iOS launch image from the app's logo,
 # assets/app-icons/logo.png: a golden censer (кандило / кадилница) on deep
-# burgundy (#33010C). Export a square PNG of at least 1024 px, put it at that
+# burgundy (#33010C). The drawing is tool/icons/app_icon.svg.
+# Export a square PNG of at least 1024 px, put it at that
 # path, and run this script again.
 #
 # macOS only: sips + python3 stdlib do the work. The logo's ground is BG below;

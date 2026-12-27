@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../models/calendar.dart';
+import '../../theme/app_icons.dart';
 import '../../theme/app_theme.dart';
 import '../../theme/app_widgets.dart';
 import '../../theme/cross_watermark.dart';
@@ -249,11 +250,11 @@ class _FastButton extends StatelessWidget {
             children: [
               Icon(
                 switch (fastType) {
-                  FastType.noFast => Icons.restaurant_outlined,
-                  FastType.dairyFast => Icons.egg_outlined,
-                  FastType.fishFast => Icons.set_meal_outlined,
-                  FastType.oilFast => Icons.water_drop_outlined,
-                  FastType.strictFast => Icons.eco_outlined,
+                  FastType.noFast => AppIcons.fastNone,
+                  FastType.dairyFast => AppIcons.fastDairy,
+                  FastType.fishFast => AppIcons.fastFish,
+                  FastType.oilFast => AppIcons.fastOil,
+                  FastType.strictFast => AppIcons.fastStrict,
                 },
                 size: 20,
                 color: _deeperRed,
